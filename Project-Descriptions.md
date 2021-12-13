@@ -40,6 +40,10 @@ The goal is to automate management tasks using the same scripting tools that are
 
 ## zml 
 
+The main idea of the Z Markup Language (ZML) is to have a programming language agnostic macro description format. 
+A ZML converter transforms existing macros into YAML file (the ZML document). After the conversion, the generated ZML document contains field names and the tags, which the converter could identify. Each field name has several tags like offset, type, description...,but additional meta data tags are not available.  For more information visit [zml](https://github.com/ambitus/zml)
+
+
 
 
  
