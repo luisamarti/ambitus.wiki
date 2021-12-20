@@ -5,7 +5,7 @@ The Vault project was a proof of concept to explore running and using JFrog Arti
 
 More information, including end-to-end instructions, visit the [artifactory-vault's repository ](https://github.com/ambitus/artifactory-vault/wiki) Wiki page 
 
-## binutils Public 
+## binutils 
 
 This is a fork of Binutils that is capable of linking ELF object files into z/OS Program Object executables.
 New contributions are welcomed from any and all contributors. The plan is to merge this project into the original Binutils project. 
